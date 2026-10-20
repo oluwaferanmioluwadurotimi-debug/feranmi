@@ -1,0 +1,46 @@
+[
+    {
+        "name": "food",
+        "amount": 1200.0
+    },
+    {
+        "name": "transportation",
+        "amount": 3000.0
+    },
+    {
+        "name": "school fee",
+        "amount": 100000.0
+    },
+    {
+        "name": "miscellaneous",
+        "amount": 30000.0
+    },
+    {
+        "name": "goodies",
+        "amount": 2000.0
+    },
+    {
+        "name": "accessories",
+        "amount": 15000.0
+    },
+    {
+        "name": "Travel",
+        "amount": 2000.0
+    },
+    {
+        "name": "Car",
+        "amount": 120000.0
+    },
+    {
+        "name": "Shoe",
+        "amount": 12345.0
+    },
+    {
+        "name": "hair",
+        "amount": 12000.0
+    },
+    {
+        "name": "css",
+        "amount": 11.0
+    }
+]
